@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070822">
+  <title>Formidable Arcade · Formidable Builders</title>
+  <meta name="description" content="Race a ghost above Bucharest or grow an AI city in the clouds. Two original games by Formidable Builders.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Formidable Arcade">
+  <meta property="og:description" content="One flight. One island. Two games about building in public.">
+  <meta property="og:image" content="./arcade.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:site_name" content="Formidable Builders">
+  <meta property="og:image:alt" content="A courier on a gold hoverbike and a tiny city above the clouds on the Formidable Arcade game selector.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="./art/icon.svg">
+  <link rel="stylesheet" href="./menu.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <main>
+    <header>
+      <a href="https://formidable.builders/" class="badge" target="_blank" rel="noopener noreferrer" aria-label="Formidable Builders">
+        <span>Formidable</span><img src="./art/formidable.svg" alt=""><span><b>&gt;_</b> builders</span>
+      </a>
+      <h1 aria-label="Formidable Arcade">
+        <svg viewBox="0 0 532 108" role="img" aria-label="Arcade">
+          <defs>
+            <linearGradient id="canary" x2="0" y2="1">
+              <stop stop-color="#fffaca"/><stop offset=".08" stop-color="#ffe857"/><stop offset=".52" stop-color="#ffda19"/>
+              <stop offset=".53" stop-color="#ffc90a"/><stop offset=".9" stop-color="#ffa318"/><stop offset="1" stop-color="#ff7240"/>
+            </linearGradient>
+            <g id="letters" fill-rule="evenodd">
+              <path id="a" d="M0 80V16H8V8H16V0H56V8H64V16H72V80H48V56H24V80ZM24 40H48V16H24Z"/>
+              <path transform="translate(80 0)" d="M0 80V0H56V8H64V16H72V40H64V48H56V56H64V64H72V80H48V72H40V64H32V56H24V80ZM24 40H48V16H24Z"/>
+              <path transform="translate(160 0)" d="M56 0V8H64V16H72V32H48V16H24V64H48V48H72V64H64V72H56V80H16V72H8V64H0V16H8V8H16V0Z"/>
+              <use href="#a" x="240"/>
+              <path transform="translate(320 0)" d="M0 80V0H48V8H56V16H64V24H72V56H64V64H56V72H48V80ZM24 64H40V56H48V24H40V16H24Z"/>
+              <path transform="translate(400 0)" d="M0 80V0H64V16H24V32H56V48H24V64H64V80Z"/>
+            </g>
+          </defs>
+          <g transform="translate(38 6) skewX(-5)">
+            <use href="#letters" y="12" fill="#06041d" stroke="#06041d" stroke-width="8"/>
+            <use href="#letters" y="11" fill="#7f2046"/>
+            <use href="#letters" y="6" fill="#d64926"/>
+            <use href="#letters" fill="url(#canary)"/>
+          </g>
+          <path fill="#ff4938" d="m509 0 5 15 16 6-16 5-5 16-6-16-16-5 16-6Z"/>
+          <path fill="#fffadf" d="m509 10 2 9 10 2-10 2-2 9-2-9-10-2 10-2Z"/>
+        </svg>
+      </h1>
+    </header>
+    <nav aria-label="Choose a game">
+      <a class="cart chosen" href="./ship-at-dawn/" data-game="ship-at-dawn">
+        <div class="art"><img class="backdrop" src="./art/dawn.webp" alt="">
+          <img class="dawn" src="./art/ship-at-dawn.svg" alt="Ship at Dawn">
+          <div class="trophy" hidden></div><p>Train your agents.<br>Beat the sunrise.</p>
+        </div>
+        <div class="shelf"><span class="which"><kbd>1</kbd>Flight <i></i> 96 seconds</span><strong>Play<span class="arrow"></span></strong></div>
+      </a>
+      <a class="cart" href="./inference-island/" data-game="inference-island">
+        <div class="art"><img class="backdrop" src="./art/island.webp" alt="">
+          <img class="island" src="./art/inference-island.svg" alt="Inference Island">
+          <div class="trophy" hidden></div><p>Build an AI city.<br>Ship more apps.</p>
+        </div>
+        <div class="shelf"><span class="which"><kbd>2</kbd>Strategy <i></i> 18 moves</span><strong>Play<span class="arrow"></span></strong></div>
+      </a>
+    </nav>
+    <footer>
+      <button id="double" aria-haspopup="dialog"><i></i><i></i><span id="label">Daily double</span><b id="progress">0 / 2</b><em>›</em></button>
+      <span class="hint"><kbd>←</kbd><kbd>→</kbd> Choose a game</span><span class="hint"><kbd>Enter</kbd> Play</span></footer>
+    <div id="status" role="status"></div>
+  </main>
+  <dialog id="scores" aria-labelledby="heading">
+    <button id="close" aria-label="Close">×</button>
+    <div id="date"></div>
+    <h2 id="heading">Daily double</h2>
+    <p id="prompt"></p>
+    <label id="saved" hidden>Flight difficulty<select id="flight-level"></select></label>
+    <div id="results">
+      <button class="result"><b>Ship at Dawn</b><span></span><small></small></button>
+      <button class="result"><b>Inference Island</b><span></span><small></small></button>
+    </div>
+    <div id="earned" hidden>
+      <label id="explain" for="duo"></label>
+      <div class="share-line">
+        <input id="duo" readonly>
+        <button id="device-share" hidden>Share…</button>
+      </div>
+      <div class="actions">
+        <button id="copy">Copy link</button>
+        <button id="download" title="Save a scorecard">Save PNG</button>
+        <button id="gif" title="Save an 8-second replay of both runs">Save GIF</button>
+      </div>
+    </div>
+    <details id="join">
+      <summary>Enter a challenge</summary>
+      <form><label for="entry">Daily double link or code</label>
+        <input id="entry" required autocomplete="off" autocapitalize="off" maxlength="4096" placeholder="Paste a link or type HACK27" spellcheck="false">
+        <button id="accept">Load challenge</button>
+      </form>
+    </details>
+    <button id="event">Play Formidable Hack ’27 <b>›</b></button>
+    <button id="leave" hidden>Back to today’s games</button>
+    <div id="note" role="status"></div>
+  </dialog>
+  <div id="player"></div>
+  <!-- games -->
+  <script src="./menu.js"></script>
+</body></html>

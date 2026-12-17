@@ -1,0 +1,66 @@
+/* Capture layout at 540 CSS pixels, with a 2× backing store for the master. */
+*, *::before, *::after { animation:none!important; transition:none!important }
+body { overflow:hidden }
+#toast { display:none!important }
+
+[data-film=dawn] :is(#tools,.main-actions,.title-links,#record,#route,.objective,#stack,#dash),
+[data-film=dawn]:not([data-shot=swarm]) :is(#announcement,#fork,.bottom),
+[data-film=dawn]:not([data-shot=dash]) .score-deck,
+[data-shot=swarm]:has(#fork[hidden]) .bottom { display:none!important }
+[data-film=dawn] #title h1 { width:73vw; top:10.1svh }
+[data-film=dawn] #title h1::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(112deg,transparent 42%,#fffaca78 50%,transparent 57%);
+  background-size:280% 100%;
+  background-position:var(--glint) center;
+  mask:url('/brand/ship-at-dawn.svg') center/contain no-repeat;
+}
+[data-film=dawn] .title-menu { bottom:21.3svh }
+[data-film=dawn] #tagline { margin:auto; max-width:22ch; text-wrap:balance; font-size:5.2vw; text-shadow:0 2px 6px #050728, 0 1px 14px #050728 }
+[data-film=dawn] #title::before { inset:56% 0 0; background:linear-gradient(transparent,#070725a8 40%,#070820cc 92%) }
+[data-shot=swarm] .bottom { top:13.9%; bottom:auto; justify-content:center }
+[data-shot=swarm] #radio { text-align:center; font-size:4.1vw; max-width:88%; letter-spacing:-.055em }
+[data-shot=swarm] #radio b { font-size:3.48vw }
+[data-shot=swarm] #announcement { top:13% }
+[data-shot=swarm] #announcement b { font-size:10vw }
+[data-shot=swarm] #announcement small { font-size:3.56vw }
+[data-shot=swarm] .gate-label { font-size:3.45vw; margin-left:-3vw }
+[data-film=dawn] .score-deck { left:50%; top:13%; transform:translateX(-50%) }
+[data-film=dawn] .score { font-size:8.75vw; gap:.3em }
+[data-film=dawn] .streak { font-size:4vw; text-align:center; justify-content:center; align-items:center; gap:.55em }
+
+[data-film=island] :is(.toolbelt,#brand,.actions,#wire,#rival,.tool,#tip,#toast,#verdict),
+[data-film=island]:not([data-shot=build]) #draft,
+[data-film=island]:is([data-shot=chain],[data-shot=orbit]) #bar { display:none!important }
+[data-film=island] #title { top:10.3svh; justify-content:flex-start }
+[data-film=island] h1 { font-size:14.5vw }
+[data-film=island] .masthead p { margin-top:1.75vh; font-size:4.73vw; text-shadow:0 2px 4px #070d43 }
+[data-film=island] #bar { top:13vh; left:10vw; right:12vw; justify-content:space-between }
+[data-film=island] #scoring>div:first-child { font-size:7.54vw }
+[data-film=island] #scoring span { font-size:4.1vw }
+[data-film=island] #turn { font-size:3.3vw }
+[data-film=island] #forecast { top:0; transform:none; right:0; left:auto; font-size:3.5vw }
+[data-film=island] #draft { bottom:20.9svh }
+[data-film=island] #draft .option { width:35vw; height:13vw }
+[data-film=island] #draft .option b { font-size:4.1vw }
+[data-film=island] #draft .option small { font-size:3vw }
+[data-film=island] #catch { top:23.4svh; font-size:4.7vw }
+[data-film=island] #ending { top:11svh; justify-content:flex-start }
+[data-film=island] #medal { font-size:4.4vw }
+[data-film=island] #ending h2 { font-size:16.5vw }
+[data-film=island] #summary { font-size:3.88vw; text-wrap:balance; max-width:81vw }
+
+[data-film=arcade] main { width:79vw; padding:0; transform:translateY(-3.3svh) }
+[data-film=arcade] :is(.shelf,footer) { display:none!important }
+[data-film=arcade] .cart { transform:none; padding:3px; border-radius:4px; background:#ffda19; box-shadow:0 5px #ad4c23,0 12px 30px #04051980 }
+[data-film=arcade] header { margin-bottom:3.3svh; gap:.65vh }
+[data-film=arcade] .badge { font-size:3.44vw }
+[data-film=arcade] h1 { width:73vw }
+[data-film=arcade] h1:before { right:104% }
+[data-film=arcade] h1:after { left:104% }
+[data-film=arcade] nav { gap:2.35svh }
+[data-film=arcade] .art p { font-size:4.29cqw; line-height:1.13 }
+[data-film=arcade] .art:after { background:linear-gradient(90deg,rgba(8,10,37,.69),rgba(9,12,53,.28) 32%,transparent 53%) }
+[data-film=arcade] .backdrop { transform-origin:74% 60% }
