@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 126 67" role="img" aria-label="Inference Island">
+  <title>Inference Island</title>
+  <!-- Letter outlines from Geist Pixel Square, available under the SIL OFL in fonts/OFL.txt. -->
+  <defs>
+    <linearGradient id="ice" x2="0" y2="1">
+      <stop stop-color="#fffef2"/><stop offset=".58" stop-color="#fff9e6"/>
+      <stop offset=".59" stop-color="#e2e4ff"/><stop offset="1" stop-color="#fffdf5"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff392"/><stop offset=".15" stop-color="#ffe24c"/>
+      <stop offset=".55" stop-color="#ffda19"/><stop offset=".56" stop-color="#ffc418"/>
+      <stop offset=".85" stop-color="#ffba0a"/><stop offset="1" stop-color="#ff9517"/>
+    </linearGradient>
+    <path id="letter-I" d="M2 19V0H4V19Z"/>
+    <path id="letter-a" d="M2 17V13H3V12H5V11H10V10H11V8H10V7H5V8H4V9H2V7H3V6H5V5H10V6H12V8H13V17H14V19H12V18H11V17H10V16H11V12H10V13H5V14H4V17H10V18H9V19H4V18H3V17Z"/>
+    <path id="letter-c" d="M2 17V15H1V9H2V7H3V6H4V5H10V6H11V7H12V8H13V10H11V9H10V8H9V7H5V8H4V9H3V15H4V16H5V17H9V16H10V15H11V14H13V16H12V17H11V18H10V19H4V18H3V17Z"/>
+    <path id="letter-d" d="M10 17V15H11V9H10V7H11V0H13V19H11V17ZM2 17V15H1V9H2V7H3V6H4V5H9V6H10V7H5V8H4V9H3V15H4V16H5V17H10V18H9V19H4V18H3V17Z"/>
+    <path id="letter-e" d="M3 9V11H11V9H10V8H9V7H5V8H4V9ZM2 17V15H1V9H2V7H3V6H4V5H10V6H11V7H12V9H13V13H3V15H4V16H5V17H10V16H11V15H13V17H12V18H10V19H4V18H3V17Z"/>
+    <path id="letter-f" d="M3 19V7H1V5H3V2H4V1H5V0H9V2H5V5H9V7H5V19Z"/>
+    <path id="letter-l" d="M1 19V17H4V2H1V0H4V1H5V2H6V17H9V19Z"/>
+    <path id="letter-n" d="M2 19V5H4V7H5V8H4V19ZM11 19V8H10V7H5V6H6V5H11V6H12V7H13V19Z"/>
+    <path id="letter-r" d="M7 7V6H8V5H11V7ZM2 19V17H4V7H2V5H6V7H7V8H6V17H9V19Z"/>
+    <path id="letter-s" d="M1 17V15H3V16H4V17H10V14H8V13H4V12H2V10H1V8H2V6H3V5H10V6H11V7H12V9H10V7H4V8H3V10H4V11H8V12H11V13H12V17H11V18H10V19H3V18H2V17Z"/>
+    <g id="Inference">
+      <use xlink:href="#letter-I" x="-2"/>
+      <use xlink:href="#letter-n" x="2.32"/>
+      <use xlink:href="#letter-f" x="16.64"/>
+      <use xlink:href="#letter-e" x="26.96"/>
+      <use xlink:href="#letter-r" x="40.28"/>
+      <use xlink:href="#letter-e" x="52.6"/>
+      <use xlink:href="#letter-n" x="65.92"/>
+      <use xlink:href="#letter-c" x="80.24"/>
+      <use xlink:href="#letter-e" x="94.56"/>
+    </g>
+    <g id="Island">
+      <use xlink:href="#letter-I" x="-2"/>
+      <use xlink:href="#letter-s" x="3.45"/>
+      <use xlink:href="#letter-l" x="16.9"/>
+      <use xlink:href="#letter-a" x="26.35"/>
+      <use xlink:href="#letter-n" x="40.8"/>
+      <use xlink:href="#letter-d" x="55.25"/>
+    </g>
+  </defs>
+  <g transform="rotate(-4 59 32)" stroke-linejoin="miter" stroke-miterlimit="2">
+    <g transform="translate(5 30) scale(1.54)">
+      <use xlink:href="#Island" y="1.85" fill="#141536" stroke="#141536" stroke-width="2.64"/>
+      <use xlink:href="#Island" fill="#141536" stroke="#141536" stroke-width="2.64"/>
+      <use xlink:href="#Island" y="1.6" fill="#ae4122" stroke="#ae4122" stroke-width="1.14"/>
+      <use xlink:href="#Island" y=".85" fill="#ef7312" stroke="#ef7312" stroke-width="1.12"/>
+      <use xlink:href="#Island" fill="url(#sun)" stroke="url(#sun)" stroke-width="1.06"/>
+    </g>
+    <g transform="translate(5 6.7)">
+      <use xlink:href="#Inference" y="1.95" fill="#141536" stroke="#141536" stroke-width="2.77"/>
+      <use xlink:href="#Inference" fill="#141536" stroke="#141536" stroke-width="2.77"/>
+      <use xlink:href="#Inference" y="1.72" fill="#796fb4" stroke="#796fb4" stroke-width="1.06"/>
+      <use xlink:href="#Inference" y=".91" fill="#b9c9f8" stroke="#b9c9f8" stroke-width="1.05"/>
+      <use xlink:href="#Inference" fill="url(#ice)" stroke="url(#ice)" stroke-width=".92"/>
+    </g>
+    <g transform="translate(10 1)">
+    <path fill="#141536" d="M107 24 109.7 29.7 115 32 109.7 34.6 107 40 104.3 34.6 99 32 104.3 29.7Z"/>
+    <path fill="#ff4938" d="M107 24.7 109 30 114.2 32 109 34 107 39.3 105 34 99.8 32 105 30Z"/>
+    <path fill="#fff5c3" d="M107 28.1 107.8 31.2 111 32 107.8 32.8 107 35.9 106.2 32.8 103 32 106.2 31.2Z"/>
+    </g>
+  </g>
+</svg>

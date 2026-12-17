@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 510 262" fill-rule="evenodd">
+  <title>Ship at Dawn</title>
+  <defs>
+    <linearGradient id="cream" x2="0" y2="100%">
+      <stop stop-color="#fffcef"/><stop offset=".61" stop-color="#fff7ed"/><stop offset=".62" stop-color="#f8eaea"/><stop offset="1" stop-color="#e4daf6"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="100%">
+      <stop stop-color="#fff885"/><stop offset=".39" stop-color="#ffe11a"/><stop offset=".66" stop-color="#ffd706"/><stop offset="1" stop-color="#ffad13"/>
+    </linearGradient>
+    <path id="ship" d="M22 0H93V23H29V37H82V44H94V87H85V96H75V102H0V78H64V61H12V54H0V14H9V7H22Z
+      M105 0H135V38H168V0H198V102H168V63H135V102H105Z
+      M211 0H265V22H253V80H265V102H211V80H223V22H211Z
+      M278 0H355V8H366V17H372V57H365V66H352V72H309V102H278Z M309 23V49H342V23Z"/>
+    <path id="dawn" d="M0 0H78V7H88V17H98V86H89V96H79V104H0Z M31 24V80H61V75H66V29H61V24Z
+      M109 104V28H117V15H128V6H139V0H190V7H202V15H212V28H219V104H187V77H141V104Z M141 54H187V32H180V24H148V32H141Z
+      M231 0H261V69H271V45H279V26H303V45H311V69H321V0H351V81H344V94H334V104H301V93H294V80H288V93H281V104H248V94H239V81H231Z
+      M363 0H394V11H402V22H410V33H418V44H425V56H432V0H462V104H429V93H421V82H413V71H405V60H397V49H393V104H363Z"/>
+    <path id="at" d="M1 47V11H6V5H12V0H32V5H38V11H43V47H30V35H14V47Z M14 23H30V12H14Z M48 0H89V12H75V47H62V12H48Z"/>
+    <g id="words">
+      <use xlink:href="#ship" transform="translate(2 1) scale(.922 1)"/>
+      <use xlink:href="#dawn" y="115"/>
+    </g>
+  </defs>
+  <g transform="translate(44 17) skewX(-8)" stroke-linejoin="round">
+    <g fill="#0c0c2b" stroke="#0c0c2b" stroke-width="15">
+      <use xlink:href="#words" y="14"/>
+      <use xlink:href="#words" y="6"/>
+      <use xlink:href="#words"/>
+    </g>
+    <use xlink:href="#ship" transform="translate(2 11) scale(.922 1)" fill="#615493"/>
+    <use xlink:href="#ship" transform="translate(2 6) scale(.922 1)" fill="#a990b6"/>
+    <use xlink:href="#ship" transform="translate(2 1) scale(.922 1)" fill="url(#cream)"/>
+    <path d="M354 39H456V98H354Z" fill="#14102e" stroke="#14102e" stroke-width="12"/>
+    <path d="M354 35H456V100H354ZM350 44H455V91H350Z" fill="#ffb713" fill-rule="evenodd"/>
+    <use xlink:href="#at" x="360" y="44" fill="#fff3db"/>
+    <use xlink:href="#dawn" y="128" fill="#8f2840"/>
+    <use xlink:href="#dawn" y="123" fill="#db4720"/>
+    <use xlink:href="#dawn" y="118" fill="#ff8311"/>
+    <use xlink:href="#dawn" y="113" fill="url(#sun)"/>
+    <path fill="#fff89b" d="M0 113H77V116H0ZM139 113H190V116H139ZM231 113H260V116H231ZM321 113H351V116H321ZM363 113H394V116H363ZM432 113H462V116H432Z"/>
+    <path fill="#fee013" d="M352 20H385V24H352ZM425 20H456V24H425Z"/>
+    <path fill="#fc3628" d="M405 -15L411 12L434 20L411 27L405 50L399 27L376 20L399 12Z"/>
+    <path fill="#fff6bb" d="M405 5L409 16L420 20L409 23L405 35L401 23L390 20L401 16Z"/>
+  </g>
+</svg>
